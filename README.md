@@ -2,6 +2,8 @@
 
 This project is a **React-based web application** for stock trading, a comprehensive trading platform offering **real-time stock market data**, **intuitive navigation**, and **advanced trading features**.
 
+[Here’s the Complete Guide to Build a Stock Trading App Clone like Zerodha in ReactJs.](https://www.sevensquaretech.com/build-zerodha-stock-trading-app-clone-reactjs/)
+
 ---
 
 ## 🚀 Features
